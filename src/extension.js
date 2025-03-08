@@ -1,9 +1,7 @@
-const { Meta, St } = imports.gi;
+import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 
-const Main = imports.ui.main;
-
-class Extension {
-
+export default class Extension {
+    
     enable() {
         Main.panel.add_style_class_name('superterran-clear-top-bar');
     }
@@ -11,8 +9,4 @@ class Extension {
     disable() {
         Main.panel.remove_style_class_name('superterran-clear-top-bar');
     }
-};
-
-function init() {
-    return new Extension();
 }
